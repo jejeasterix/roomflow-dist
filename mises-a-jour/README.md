@@ -9,6 +9,7 @@ redémarrer quand elle est prête. Les installateurs sont dans les
 
 | Version | Date | En bref |
 |---|---|---|
+| [v1.0.73](v1.0.73.md) | 01/12/2026 | Ctrl+Z dans l'inspecteur ; Bibliothèque étendue lue par les lecteurs d'écran ; cadenas du Manager, styles de Zone, copie d'une fiche reprise et essai hors ligne corrigés |
 | [v1.0.72](v1.0.72.md) | 28/11/2026 | Sans accès Cloud, Studio travaille en local, sur ce poste, et le dit |
 | [v1.0.71](v1.0.71.md) | 28/11/2026 | Câbles virtuels transformés dans le schéma unifilaire, comme les câbles classiques |
 | [v1.0.70](v1.0.70.md) | 24/11/2026 | Nouvelle fenêtre de mise à jour, avec « Le saviez-vous ? » ; présentation des catalogues montrée une fois à tous |
