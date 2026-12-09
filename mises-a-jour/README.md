@@ -9,6 +9,7 @@ redémarrer quand elle est prête. Les installateurs sont dans les
 
 | Version | Date | En bref |
 |---|---|---|
+| [v1.0.74](v1.0.74.md) | 09/12/2026 | Aperçu de l'export PDF, case « Cartouche sur chaque page », nouvelles tailles par défaut |
 | [v1.0.73](v1.0.73.md) | 01/12/2026 | Ctrl+Z dans l'inspecteur ; Bibliothèque étendue lue par les lecteurs d'écran ; cadenas du Manager, styles de Zone, copie d'une fiche reprise et essai hors ligne corrigés |
 | [v1.0.72](v1.0.72.md) | 28/11/2026 | Sans accès Cloud, Studio travaille en local, sur ce poste, et le dit |
 | [v1.0.71](v1.0.71.md) | 28/11/2026 | Câbles virtuels transformés dans le schéma unifilaire, comme les câbles classiques |
