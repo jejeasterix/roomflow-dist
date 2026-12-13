@@ -9,6 +9,7 @@ redémarrer quand elle est prête. Les installateurs sont dans les
 
 | Version | Date | En bref |
 |---|---|---|
+| [v1.0.76](v1.0.76.md) | 14/12/2026 | 46 pictogrammes de plus en 10 catégories, 128 nouvelles fiches produits et 71 fiches Générique, logos des marques mis à jour, CLI : historique de salle et visites BE et EDUC |
 | [v1.0.75](v1.0.75.md) | 11/12/2026 | Inspecteur refait, styles prêts à choisir, écriture directe sur l'objet, bulle d'annotation, cadenas sur les objets |
 | [v1.0.74](v1.0.74.md) | 09/12/2026 | Aperçu de l'export PDF, case « Cartouche sur chaque page », nouvelles tailles par défaut |
 | [v1.0.73](v1.0.73.md) | 01/12/2026 | Ctrl+Z dans l'inspecteur ; Bibliothèque étendue lue par les lecteurs d'écran ; cadenas du Manager, styles de Zone, copie d'une fiche reprise et essai hors ligne corrigés |
