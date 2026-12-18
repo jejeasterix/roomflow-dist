@@ -9,6 +9,7 @@ redémarrer quand elle est prête. Les installateurs sont dans les
 
 | Version | Date | En bref |
 |---|---|---|
+| [v1.0.79](v1.0.79.md) | 18/12/2026 | Évaluation : tous les exports de fichiers (PDF, DXF, Excel, CSV) grisés, Cloud : l'achat en ligne est ouvert, textes du verrou corrigés |
 | [v1.0.78](v1.0.78.md) | 15/12/2026 | Export PDF plus net (relief des nodes, texte cherchable), bouton « Ajuster le schéma à la page », câble sélectionné exporté normalement, Paramètres des nodes : export complet et origine des réglages |
 | [v1.0.77](v1.0.77.md) | 14/12/2026 | Corrections et améliorations |
 | [v1.0.76](v1.0.76.md) | 14/12/2026 | 46 pictogrammes de plus en 10 catégories, 126 nouvelles fiches produits et 74 fiches Générique, logos des marques mis à jour, CLI : historique de salle et visites BE et EDUC |
